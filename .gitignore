@@ -1,0 +1,9 @@
+# Ignore audio files to avoid copyright issues — users add their own
+*.mp3
+*.mp4
+*.wav
+*.ogg
+*.flac
+*.aac
+*.wma
+*.m4a

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Picker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+<h1>Build your site!</h1>
+<p>This website will let you pick a background color, text color, and other things for this webpage!</p>
+<h2>Choose your background color:</h2>
+
+<div>
+    <input type="color" id="colorPickerBG" name="colorPickerBG">
+    <label for="colorPicker">Select your desired color</label>
+</div>
+
+<h2>Choose your text color:</h2>
+
+<div>
+    <input type="color" id="colorPickerTxt" name="colorPickerTxt">
+    <label for="colorPicker">Select your desired color</label>
+</div>
+
+<h2>Choose your song:</h2>
+
+<div id="songSelector">
+    <!-- Each radio button corresponds to a song file the user drops into the project (audio folder!!)"" -->
+    <input type="radio" id="songNone" name="songChoice" value="none" checked>
+    <label for="songNone">No music</label>
+
+    <input type="radio" id="song1" name="songChoice" value="audio/song1.mp4">
+    <label for="song1">Song 1</label>
+
+    <input type="radio" id="song2" name="songChoice" value="audio/song2.mp4">
+    <label for="song2">Song 2</label>
+
+    <input type="radio" id="song3" name="songChoice" value="audio/song3.mp4">
+    <label for="song3">Song 3</label>
+
+    <input type="radio" id="song4" name="songChoice" value="audio/song4.mp4">
+    <label for="song4">Song 4</label>
+
+    <input type="radio" id="song5" name="songChoice" value="audio/song5.mp4">
+    <label for="song5">Song 5</label>
+</div>
+
+<!-- The audio player appears below once a song is selected -->
+<audio id="audioPlayer">
+    <source id="audioSource" src="" type="video/mp4">
+    Your browser does not support the audio element.
+</audio>
+
+<!-- <h2>Last, choose the scene below:</h2>
+
+<div>
+     Here to add a few moving scenes so when you scroll down itll be a cute little video player or moving scenery to go along with the music. Maybe later add a cute sprite or animal to enjoy the scene. Add stickers.
+</div> -->
+
+<script src="script.js"></script>
+</body>
+</html>
